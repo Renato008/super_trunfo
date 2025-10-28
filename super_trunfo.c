@@ -76,5 +76,6 @@ printf("\n");
     printf("PIB: %.2f bilhoes de reais\n", PIB);
     printf("Numero de Pontos Turisticos: %d\n", numero_ponto_turistico);
 
-    return 0; // Finaliza Programa
+    return 0;  // Finaliza Programa
+
 }
